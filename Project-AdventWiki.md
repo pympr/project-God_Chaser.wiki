@@ -11,4 +11,5 @@ _-Untuk menggunakan tulis keterangan dari konten dan diikuti dengan link/tautan 
 Rambut Bobcut hair style(https://goo.gl/k8Ao8T)
 
 Mainchara's Jacket + Collar + Hood (http://starocean.wikia.com/wiki/Fidel_Camus)
+
 Mainchara's Armored left hand (Black desert online dark knight left hand -rose design)
