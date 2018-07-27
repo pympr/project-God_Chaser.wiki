@@ -13,3 +13,6 @@ Rambut Bobcut hair style(https://goo.gl/k8Ao8T)
 Mainchara's Jacket + Collar + Hood (http://starocean.wikia.com/wiki/Fidel_Camus)
 
 Mainchara's Armored left hand (Black desert online dark knight left hand -rose design)
+
+False God = FFXIV Primals
+http://finalfantasy.wikia.com/wiki/Primal
