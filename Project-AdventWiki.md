@@ -18,3 +18,7 @@ False God = FFXIV Primals
 (http://finalfantasy.wikia.com/wiki/Primal)
 
 Guild leader hair = short hair (3DCG Saya)
+
+FFXIV Lady Suikan = (https://mogsales.com/index.php/seasonal/seasonal-unisex-3/product/723-lady-s-suikan-set)
+
+FFXIV Falconer boots = (https://na.finalfantasyxiv.com/lodestone/playguide/db/item/e2d8e6090cd)
