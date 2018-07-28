@@ -15,4 +15,6 @@ Mainchara's Jacket + Collar + Hood (http://starocean.wikia.com/wiki/Fidel_Camus)
 Mainchara's Armored left hand (Black desert online dark knight left hand -rose design)
 
 False God = FFXIV Primals
-http://finalfantasy.wikia.com/wiki/Primal
+(http://finalfantasy.wikia.com/wiki/Primal)
+
+Guild leader hair = short hair (3DCG Saya)
