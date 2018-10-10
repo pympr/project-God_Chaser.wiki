@@ -1,0 +1,1 @@
+Mainchara adalah seorang perempuan lulusan terbaik dari sekolah knight
