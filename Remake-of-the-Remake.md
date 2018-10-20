@@ -1,14 +1,17 @@
-Ada seorang adventurer yang sudah lulus dari sekolahnya, Sekolahnya adalah Sekolah untuk kesatria, mengajarkan berbagai cara untuk bertarung dengan senjata tajam maupun tumpul. Dari sekolah itu ada 3 lulusan kesatria pedang terbaik.
-Salah satu dari lulusan terbaik itu bernama Mainchara. Dia ingin sekali menjadi petualang(Adventurer) untuk menjelajahi dunia yang masih muda ini. Namun ada tiga hal penting yang harus dimiliki untuk menjadi adventurer yang sukses, ketiga hal itu disebut Adventurer key.
+Ada seorang adventurer yang sudah lulus dari sekolahnya, Sekolahnya adalah Sekolah untuk kesatria, mengajarkan berbagai cara untuk bertarung dengan senjata tajam maupun tumpul. Dari sekolah itu ada 3 lulusan kesatria pedang terbaik. Salah satu dari lulusan terbaik itu bernama Mainchara. Dia ingin sekali menjadi petualang(Adventurer) untuk menjelajahi dunia yang masih muda ini. Namun ada tiga hal penting yang harus dimiliki untuk menjadi adventurer yang sukses, ketiga hal itu disebut Adventurer key.
+
 Dari Adventurer key, yang pertama adalah Kekuatan, untuk menjelajahi dunia tentu seorang adventurer harus kuat terhadap rintangan yang ada. Yang kedua adalah Kekayaan, kekayaan harta maupun pengetahuan adalah hal penting untuk seorang adventurer. Dan yang terakhir adalah popularitas, bila penemuan seorang adventurer tidak populer maka penemuan itu mungkin sudah ditemukan oleh adventurer lain atau akurasi penemuan itu tidak tepat dan masuk akal.
 Untuk mendapatkan semua itu adalah dengan cara membuat guild atau bergabung dengan guild. Karena Mainchara ingin cepat-cepat menjadi adventurer maka Mainchara memilih untuk bergabung dengan guild yang sudah ada. Dan bila menjelajah sendiri, maka adventurer lain akan menyebut penjelajah solo seorang perompak karena tidak terdaftar dari list adventurer.
+
 Mainchara sebelumnya sudah mengetahui guild-guild terbaik yang ada dan dimana guild itu berada, kehebatan guild-guild ini telah diakui oleh The Ruler, maka The Ruler membuat sistem ranking dimana ranking pertama adalah guild saat ini yang terkuat.
 The Ruler adalah kerajaan yang ada saat ini, The Ruler juga yang mengetahui banyak tentang dunia ini, dan The Ruler juga melindungi para adventurer dan yang bukan adventurer.
 Pada saat Mainchara ingin menyewa transportasi, Mainchara bertemu dengan seorang Freelancer yang menawarkan jasa keamanannya. Dia terlihat seperti seorang perompak namun dia mempunyai emblem Freelancer adventurer.
 Freelancer adventurer : “Hey adventurer muda, mau kah aku bantu adventurenya, hanya dengan uang yang cukup per bulan maka aku akan membelamu sampai mati!”
+
 Namun Mainchara ingat ajaran gurunya kalau Freelancer seperti ini biasanya adalah mantan kriminal yang ingin diakui kembali menjadi adventurer, biasanya menjebak adventurer untuk diberikan kepada boss perompak. Jadi Mainchara menolak tawaran Freelancer tersebut.
 Mainchara : “Maaf, tidak tertarik.”
 Mainchara pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan unggas berukuran besar, orang-orang sering memanggilnya unggas, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
+
 Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta mainchara.  
 Perompak 1 : “Hei kau wanita muda, kami ber-empat ini adalah keamanan jalan ini, sebaiknya kau membayar biaya keamanan supaya selamat sampai tujuan, bila tidak tubuhmu sebagai bayarannya pun tidak apa-apa. Hahahaha!!”
 Perompak 4 : “Bos, sepertinya wanita ini adalah adventurer, kita harus hati-hati bos.”
