@@ -24,3 +24,5 @@ FFXIV Lady Suikan = (https://mogsales.com/index.php/seasonal/seasonal-unisex-3/p
 FFXIV Falconer boots = (https://na.finalfantasyxiv.com/lodestone/playguide/db/item/e2d8e6090cd)
 
 god Alma
+
+False god = Primal
