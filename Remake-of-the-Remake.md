@@ -1,21 +1,23 @@
-Ada seorang adventurer yang sudah lulus dari sekolahnya, Sekolahnya adalah Sekolah untuk kesatria, mengajarkan berbagai cara untuk bertarung dengan senjata tajam maupun tumpul. Dari sekolah itu ada 3 lulusan kesatria pedang terbaik. Salah satu dari lulusan terbaik itu bernama Mainchara. Dia ingin sekali menjadi petualang(Adventurer) untuk menjelajahi dunia yang masih muda ini. Namun ada tiga hal penting yang harus dimiliki untuk menjadi adventurer yang sukses, ketiga hal itu disebut Adventurer key.
+Diketahui, ada seorang petualang yang telah lulus dari sekolahnya yang merupakan sekolah untuk khusus berlatih menjadi seorang kesatria. Pada sekolah tersebut mengajarkan berbagai cara untuk bertarung, baik dengan senjata tajam maupun tumpul. Di era persaingan yang sengit untuk menjadi yang terbaik di sekolah kesatria tersebut mucul 3 lulusan kesatria pedang terbaik dengan skor kelulusan yang tidak pernah ada yang mencapai skor tersebut dari angkatan manapun yang menyamainya. Salah satu dari lulusan terbaik itu bernama Marvy. 
 
-Dari Adventurer key, yang pertama adalah Kekuatan, untuk menjelajahi dunia tentu seorang adventurer harus kuat terhadap rintangan yang ada. Yang kedua adalah Kekayaan, kekayaan harta maupun pengetahuan adalah hal penting untuk seorang adventurer. Dan yang terakhir adalah popularitas, bila penemuan seorang adventurer tidak populer maka penemuan itu mungkin sudah ditemukan oleh adventurer lain atau akurasi penemuan itu tidak tepat dan masuk akal.
-Untuk mendapatkan semua itu adalah dengan cara membuat guild atau bergabung dengan guild. Karena Mainchara ingin cepat-cepat menjadi adventurer maka Mainchara memilih untuk bergabung dengan guild yang sudah ada. Dan bila menjelajah sendiri, maka adventurer lain akan menyebut penjelajah solo seorang perompak karena tidak terdaftar dari list adventurer.
+Marvy diketahui merupakan seorang kesatria yang memiliki keinginan menjadi petualang (Adventurer) yang kuat dan handal untuk menjelajahi dunia penuh misteri yang saat ini masih dalam tahap penciptaan yang berangsur - angsur. Dalam langkah menjadi kesatria yang hebat, telah disepakati oleh seluruh petualang yang ada di dunia terdapat tiga prinsip yang harus dimiliki untuk menjadi petualang, ketiga hal itu disebut Adventurer key.
 
-Mainchara sebelumnya sudah mengetahui guild-guild terbaik yang ada dan dimana guild itu berada, kehebatan guild-guild ini telah diakui oleh The Ruler, maka The Ruler membuat sistem ranking dimana ranking pertama adalah guild saat ini yang terkuat.
-The Ruler adalah kerajaan yang ada saat ini, The Ruler juga yang mengetahui banyak tentang dunia ini, dan The Ruler juga melindungi para adventurer dan yang bukan adventurer.
-Pada saat Mainchara ingin menyewa transportasi, Mainchara bertemu dengan seorang Freelancer yang menawarkan jasa keamanannya. Dia terlihat seperti seorang perompak namun dia mempunyai emblem Freelancer adventurer.
-Freelancer adventurer : “Hey adventurer muda, mau kah aku bantu adventurenya, hanya dengan uang yang cukup per bulan maka aku akan membelamu sampai mati!”
+_Dari Adventurer key, yang pertama adalah Kekuatan, untuk menjelajahi dunia tentu seorang petualang harus kuat terhadap rintangan yang ada. Yang kedua adalah Kekayaan, kekayaan harta maupun pengetahuan adalah hal penting untuk seorang petualang. Dan yang terakhir adalah Popularitas, bila penemuan seorang petualang tidak populer maka penemuan itu mungkin sudah ditemukan oleh petualang lain atau akurasi penemuan itu tidak tepat dan masuk akal._
+_Untuk mendapatkan semua itu adalah dengan cara membuat guild atau bergabung dengan guild. Karena Marvy ingin cepat-cepat menjadi petualang maka Marvy memilih untuk bergabung dengan guild yang sudah ada. Dan bila menjelajah sendiri, maka adventurer lain akan menyebut penjelajah solo seorang perompak karena tidak terdaftar dari list adventurer._
 
-Namun Mainchara ingat ajaran gurunya kalau Freelancer seperti ini biasanya adalah mantan kriminal yang ingin diakui kembali menjadi adventurer, biasanya menjebak adventurer untuk diberikan kepada boss perompak. Jadi Mainchara menolak tawaran Freelancer tersebut.
-Mainchara : “Maaf, tidak tertarik.”
-Mainchara pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan unggas berukuran besar, orang-orang sering memanggilnya unggas, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
+_Marvy sebelumnya sudah mengetahui guild-guild terbaik yang ada dan dimana guild itu berada, kehebatan guild-guild ini telah diakui oleh The Ruler, maka The Ruler membuat sistem ranking dimana ranking pertama adalah guild saat ini yang terkuat._
+_The Ruler adalah kerajaan yang ada saat ini, The Ruler juga yang mengetahui banyak tentang dunia ini, dan The Ruler juga melindungi para adventurer dan yang bukan petualang._
+Pada saat Marvy ingin menyewa sebuah transportasi, Marvy bertemu dengan seorang Mercenary yang menawarkan jasa keamanannya. Dia terlihat seperti seorang perompak dengan wajah garang namun dia mempunyai emblem Mercenary adventurer.
+Mercenary : “Yo! Nona petualang muda kau perlu bantuan ? Aku akan senang hati membantu mu." Cukup beri Aku Gold yang kita sepakati tiap bulan maka Aku ,Azex Dellorto Vorengih sang Enforcer akan membelamu sampai mati!!”
+
+Namun Marvy ingat apa yang dikatakan Gurunya, bahwa jika menemui Mercenary seperti ini biasanya adalah dia merupakan mantan kriminal yang ingin diakui kembali menjadi petualang, biasanya menjebak petualang baru atau kurang pengalaman untuk diculik dan diberikan kepada boss perompak untuk dijadikan tawanan. Oleh karena itu Marvy pun menolak tawaran Mercenary tersebut.
+Marvy: “Hmmm, Maaf Aku tidak tertarik.”
+Marvy pun kemudian pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan Land Bird berukuran besar, orang-orang sering memanggilnya Dodo, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
 
 Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta mainchara.  
-Perompak 1 : “Hei kau wanita muda, kami ber-empat ini adalah keamanan jalan ini, sebaiknya kau membayar biaya keamanan supaya selamat sampai tujuan, bila tidak tubuhmu sebagai bayarannya pun tidak apa-apa. Hahahaha!!”
-Perompak 4 : “Bos, sepertinya wanita ini adalah adventurer, kita harus hati-hati bos.”
-Perompak 1 : “Tidak usah khawatir, adventurer atau bukan dia tetap saja wanita. Hahaha!!”
+Perompak 1 : “Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melanjutkan perjalanan mu, agar Kau selamat Kau harus membayar biaya keamanan, bila tidak Muehehe" . "Kau bisa menggunakan tubuhmu sebagai bayarannya pun tidak apa-apa. Muehehehe!!”
+Perompak 4 : “Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”
+Perompak 1 : “Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”
 	Ke-empat perompak ini tertawa sambil menghalangi jalan Mainchara, namun Mainchara mengabaikan ke-empat perompak itu dan memaksa mendorong-dorong perompak dengan unggasnya.
 Perompak 3 : “Hei! Kau tidak boleh seenaknya lewat!”
 Perompak 3 menarik Mainchara jatuh dari unggasnya.
