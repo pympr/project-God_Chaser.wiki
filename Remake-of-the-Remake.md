@@ -17,22 +17,42 @@ Marvy: **“Hmmm, Maaf Aku tidak tertarik.”**
 
 Mercenary tersebut terlihat cemberut dan berwajah masam, Marvy pun kemudian pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan Land Bird berukuran besar, orang-orang sering memanggilnya Dodo, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
 
-Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta mainchara.  
+Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta Marvy.
+  
 Perompak 1 : **“Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melanjutkan perjalanan mu, agar Kau selamat Kau harus membayar biaya keamanan, bila tidak Muehehe" . "Kau bisa menggunakan tubuhmu sebagai bayarannya pun tidak apa-apa. Muehehehe!!”**
 Perompak 4 :** “Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”**
-Perompak 1 : “Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”
-	Ke-empat perompak ini tertawa sambil menghalangi jalan Mainchara, namun Mainchara mengabaikan ke-empat perompak itu dan memaksa mendorong-dorong perompak dengan unggasnya.
-Perompak 3 : “Hei! Kau tidak boleh seenaknya lewat!”
-Perompak 3 menarik Mainchara jatuh dari unggasnya.
-Perompak 2 : “Tidak usah lama menunggu, lebih baik kita langsung saja nikmati wanita ini!”
+Perompak 1 :** “Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”**
 
-Karena Mainchara sudah terlatih, Mainchara menendang semua kepala perompak satu-per-satu sebelum para perompak bisa mengambil senjatanya. Mainchara bisa bertarung melawan semua perompak, namum setelah beberapa menit perompak menggunakan tanah yang dilemparkan ke mata Mainchara membuat mata Mainchara tidak bisa melihat sementara. 
-Perompak 1 : “Lihat apa yang terjadi, sebaiknya kau membayar iya kan?”
+Ke-empat perompak ini tertawa sambil menghalangi jalan Marvy, namun Marvy mengabaikan ke-empat Perompak itu dan memaksa mendorong-dorong perompak dengan Dodonya
+
+Perompak 3 : **“Hah! Mau kemana Kau?! Kau tidak boleh seenaknya lewat!”**
+
+Perompak 3 menarik Mainchara jatuh dari unggasnya.
+
+Perompak 2 : **“Ayolah Bos, Jangan banyak lama, kita langsung saja nikmati nona muda ini!”**
+
+Disinilah medan uji coba kemampuan Marvy yang sudah terlatih, Marvy menendang semua kepala perompak satu-per-satu sebelum para perompak bisa mengambil senjatanya. Marvy bisa bertarung melawan semua perompak, namum setelah beberapa menit perompak menggunakan tanah yang dilemparkan ke mata Marvy membuat mata Marvy tidak bisa melihat sementara. 
+
+Perompak 1 : **“Hah! Lihat" . "Sudah Ku katakan, sebaiknya Kau membayar". Perompak mendekatkan wajahnya ke wajah Marvy sembari berbisik. "iya kan? muehehehe”**
+
 Perompak berhasil membuka jaket Mainchara namun...
-Freelancer Adventurer : “Hey! Kau lagi!”
-Freelancer yang tadi datang menyelamatkan, menabrakan unggas miliknya ke Perompak yang telah membuka jaket Mainchara.
-Freelancer Adventurer : “Orang-orang sering memanggilku Enforcer, dan kalian tidak ada tandingannya dengan Enforcer!”
-Ternyata Freelancer tersebut adalah Enforcer, Enforcer ini adalah seorang barbarian, lebih ganas dari hewan buas yang ada, menyerang dengan brutal, membuat semua perhatian kepadanya, membiarkan Mainchara mempunya peluang untuk menyerang sampai semua perompak kalah.
+
+Mercenary: **“Huh, ada apa itu ?". **
+
+Mercenary melihat yang sedang ditawan oleh perompak adalah wajah yang dia kenal
+
+Mercenary: **"Dia itu kan?!”**
+
+Mercenary bergegas datang menyelamatkan, menabrakan Dodo miliknya ke Perompak yang telah menawan dan berusaha membuka pakaian Marvy.
+
+Mercenary: **"Oi, Kau baik-baik saja ?"."Sepertinya kau baik-baik saja** sembari melihat keadaan Marvy
+Mercenary: **“Dengarlah!. Orang-orang sering memanggilku Enforcer, dan kalian tidak ada tandingannya dengan Enforcer!”** Berkata demikian sembari memasang wajah cocky (referensi LuBu DW)
+
+Marvy: "Aku sudah dengar, sebelumnya kau sudah bilang kan?".
+&& Narasi dalam hati Marvy: "Ternyata dia Enforcer yang dirumorkan itu, Pantas saja sangat kuat".
+ 
+Ternyata Mercenary tersebut adalah Enforcer, Enforcer ini adalah seorang barbarian, lebih ganas dari hewan buas yang ada, menyerang dengan brutal, membuat semua perhatian kepadanya, membiarkan Mainchara mempunya peluang untuk menyerang sampai semua perompak kalah.
+
 Enforcer : “Jalan dari sini menuju timur memang dipenuhi perompak yang sering merampok adventurer baru. Kalau boleh tau tujuan mu kemana?”
 Mainchara : “Menuju kota Turaag, aku akan memulai kehidupan sebagai adventurer ku di sana.”
 Enforcer : "oh kota Turaag. Memang kota itu banyak adventurer muda sepertimu, bahkan aku memulai adventure ku mulai dari sana."
