@@ -8,15 +8,17 @@ _Untuk mendapatkan semua itu adalah dengan cara membuat guild atau bergabung den
 _Marvy sebelumnya sudah mengetahui guild-guild terbaik yang ada dan dimana guild itu berada, kehebatan guild-guild ini telah diakui oleh The Ruler, maka The Ruler membuat sistem ranking dimana ranking pertama adalah guild saat ini yang terkuat._
 _The Ruler adalah kerajaan yang ada saat ini, The Ruler juga yang mengetahui banyak tentang dunia ini, dan The Ruler juga melindungi para adventurer dan yang bukan petualang._
 Pada saat Marvy ingin menyewa sebuah transportasi, Marvy bertemu dengan seorang Mercenary yang menawarkan jasa keamanannya. Dia terlihat seperti seorang perompak dengan wajah garang namun dia mempunyai emblem Mercenary adventurer.
-Mercenary : “Yo! Nona petualang muda kau perlu bantuan ? Aku akan senang hati membantu mu." Cukup beri Aku Gold yang kita sepakati tiap bulan maka Aku ,Azex Dellorto Vorengih sang Enforcer akan membelamu sampai mati!!”
+
+Mercenary : **“Yo! Nona petualang muda kau perlu bantuan ? Aku akan senang hati membantu mu." Cukup beri Aku Gold yang kita sepakati tiap bulan maka Aku ,Azex Dellorto Vorengih sang Enforcer akan membelamu sampai mati!!”**
 
 Namun Marvy ingat apa yang dikatakan Gurunya, bahwa jika menemui Mercenary seperti ini biasanya adalah dia merupakan mantan kriminal yang ingin diakui kembali menjadi petualang, biasanya menjebak petualang baru atau kurang pengalaman untuk diculik dan diberikan kepada boss perompak untuk dijadikan tawanan. Oleh karena itu Marvy pun menolak tawaran Mercenary tersebut.
-Marvy: “Hmmm, Maaf Aku tidak tertarik.”
+
+Marvy: **“Hmmm, Maaf Aku tidak tertarik.”**
 Marvy pun kemudian pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan Land Bird berukuran besar, orang-orang sering memanggilnya Dodo, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
 
 Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta mainchara.  
-Perompak 1 : “Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melanjutkan perjalanan mu, agar Kau selamat Kau harus membayar biaya keamanan, bila tidak Muehehe" . "Kau bisa menggunakan tubuhmu sebagai bayarannya pun tidak apa-apa. Muehehehe!!”
-Perompak 4 : “Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”
+Perompak 1 : **“Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melanjutkan perjalanan mu, agar Kau selamat Kau harus membayar biaya keamanan, bila tidak Muehehe" . "Kau bisa menggunakan tubuhmu sebagai bayarannya pun tidak apa-apa. Muehehehe!!”**
+Perompak 4 :** “Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”**
 Perompak 1 : “Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”
 	Ke-empat perompak ini tertawa sambil menghalangi jalan Mainchara, namun Mainchara mengabaikan ke-empat perompak itu dan memaksa mendorong-dorong perompak dengan unggasnya.
 Perompak 3 : “Hei! Kau tidak boleh seenaknya lewat!”
