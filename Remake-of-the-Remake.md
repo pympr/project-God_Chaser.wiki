@@ -14,7 +14,8 @@ Mercenary : **“Yo! Nona petualang muda kau perlu bantuan ? Aku akan senang hat
 Namun Marvy ingat apa yang dikatakan Gurunya, bahwa jika menemui Mercenary seperti ini biasanya adalah dia merupakan mantan kriminal yang ingin diakui kembali menjadi petualang, biasanya menjebak petualang baru atau kurang pengalaman untuk diculik dan diberikan kepada boss perompak untuk dijadikan tawanan. Oleh karena itu Marvy pun menolak tawaran Mercenary tersebut.
 
 Marvy: **“Hmmm, Maaf Aku tidak tertarik.”**
-Marvy pun kemudian pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan Land Bird berukuran besar, orang-orang sering memanggilnya Dodo, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
+
+Mercenary tersebut terlihat cemberut dan berwajah masam, Marvy pun kemudian pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan Land Bird berukuran besar, orang-orang sering memanggilnya Dodo, unggas ini adalah alternatif kuda karena kuda ongkos perawatan kuda terlalu mahal.
 
 Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta mainchara.  
 Perompak 1 : **“Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melanjutkan perjalanan mu, agar Kau selamat Kau harus membayar biaya keamanan, bila tidak Muehehe" . "Kau bisa menggunakan tubuhmu sebagai bayarannya pun tidak apa-apa. Muehehehe!!”**
