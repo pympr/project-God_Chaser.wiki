@@ -38,3 +38,6 @@ https://i.gyazo.com/eb709aef08ad28205ff682317f9ccf22.png
 https://i.gyazo.com/3ff029605ab028ef88ed4483738cbb11.png
 
 https://i.kym-cdn.com/photos/images/original/001/210/087/180.jpg
+
+emblem The Adventurer key
+https://i.gyazo.com/add246998e749bbf610fc84eda7979ed.png
