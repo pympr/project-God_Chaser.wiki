@@ -73,9 +73,9 @@ Mainchara : "Baik akan saya akan bergabung!"
 Mainchara dan Linfei berjabat tangan. Namun tiba-tiba Enforcer datang secara cepat menabrak Mainchara dan menyerang Linfei. Linfei menahan serangan Enforcer dengan perisai sihirnya.
 Enforcer : “Kau yakin akan masuk guild busuk ini huh!? Apa kau yakin!?”
 Enforcer menanyakan pertanyaan tersebut kepada Mainchara secara teriak-teriak.
-Enforcer : “Nama guild ini awalnya adalah Medevic! tapi wanita ini mencurinya dengan cara licik! Menggunakan wewenang The Ruler supaya saya, sebagai Linfei tidak bisa mempertahankan posisi saya!”
+Enforcer : “Nama guild ini awalnya adalah Medevic! tapi wanita ini mencurinya dengan cara licik! Menggunakan wewenang The Ruler supaya saya, sebagai Ketua guild tidak bisa mempertahankan posisi saya!”
 
-Linfei : “Mainchara jangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua sebelumnya!”
+Linfei : “Mainchara jangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”
 Mainchara membantu Linfei karena perkataan Linfei lebih masuk akal. Mainchara menebas Enforcer membuatnya jatuh. Enforcer pun pergi sambil meneror.
 Enforcer : "Akan aku balas perbuatanmu ini, Tidak akan ku lupakan!"
 Semua anggota Guild keluar gedung guild untuk melihat apa yang terjadi, namun kejadian singkat tadi sudah berakhir, semua orang pun menyambut Mainchara yang baru saja bergabung ke guild.
