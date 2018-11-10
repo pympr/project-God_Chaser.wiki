@@ -41,3 +41,6 @@ https://i.kym-cdn.com/photos/images/original/001/210/087/180.jpg
 
 emblem The Adventurer key
 https://i.gyazo.com/add246998e749bbf610fc84eda7979ed.png
+
+leg tackle silat
+https://youtu.be/eKtvLxTunVg?t=110
