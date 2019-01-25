@@ -58,38 +58,54 @@ Mainchara : “Menuju kota Turaag, aku akan memulai kehidupan sebagai adventurer
 Enforcer : "oh kota Turaag. Memang kota itu banyak adventurer muda sepertimu, bahkan aku memulai adventure ku mulai dari sana."
 Enforcer : "kita akan kesana bersama, tidak perlu bayar, karena saya pun butuh teman di perjalanan ini."
 Enforcer : “Pedang yang kau bawa menunjukan bahwa kau bisa bertarung dan bukan seorang penakut. Lebih baik kita bekerja sama.”
+
 Di perjalanan yang panjang, banyak tantangan dan rintangan yang menghadang Enforcer dan Mainchara, mereka berdua bekerja sama agar tidak dirampok atau dihabisi hewan buas, membuat persahabatan yang erat.
 Setelah sampai di kota Turaag, mereka berpisah.
+
 Enforcer : “Kita sampai di Turaag, kota yang membuat para adventurer sukses di dunia ini.”
+
 Mainchara : “Terima kasih atas perlindungannya.”
+
 Enforcer : “Tidak apa-apa, karena saya juga ingin memulai ulang. Good day!”
+
 	Mainchara langsung mencari tempat Guild yang dituju. Kota Turaag adalah kota besar yang megah. Banyak bangunan besar dan prajurit The Ruler yang berpatroli dengan gagah. Mainchara pun perhatiannya teralihkan karena kemegahan kota ini. Namun tidak lama Mainchara menemukan tempat Guild yang di tuju. Mainchara langsung bertemu dengan Linfei dan memintanya untuk bergabung.
+
 Linfei : "Selamat datang di guild Vyhercanoise. Guild kami handal dalam crafting dan explorasi, namun kami kekurangan Striker, tapi bila kami menemukan Striker kami akan menjadi guild yang kuat. apakah kau seorang Striker?"
 Mainchara : "Striker!?” 
 Mainchara menyebutkan istilah itu dengan nada suara yang kebingungan.
 Linfei : “Striker adalah seorang yang handal dalam menyerang, targetnya bisa orang atau monster, kadang juga sebuah benda atau bangunan.”
 Linfei : "Maaf sebaiknya saya memperkenalkan diri dulu. Nama saya Linfei. saya adalah Ketua Guild disini. Apakah kau ingin bergabung dengan guild kami sebagai striker?"
 Mainchara : "Baik akan saya akan bergabung!"
+
 Mainchara dan Linfei berjabat tangan. Namun tiba-tiba Enforcer datang secara cepat menabrak Mainchara dan menyerang Linfei. Linfei menahan serangan Enforcer dengan perisai sihirnya.
+
 Enforcer : “Kau yakin akan masuk guild busuk ini huh!? Apa kau yakin!?”
 Enforcer menanyakan pertanyaan tersebut kepada Mainchara secara teriak-teriak.
 Enforcer : “Nama guild ini awalnya adalah Medevic! tapi wanita ini mencurinya dengan cara licik! Menggunakan wewenang The Ruler supaya saya, sebagai Ketua guild tidak bisa mempertahankan posisi saya!”
-
 Linfei : “Mainchara jangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”
+
 Mainchara membantu Linfei karena perkataan Linfei lebih masuk akal. Mainchara menebas Enforcer membuatnya jatuh. Enforcer pun pergi sambil meneror.
+
 Enforcer : "Akan aku balas perbuatanmu ini, Tidak akan ku lupakan!"
+
 Semua anggota Guild keluar gedung guild untuk melihat apa yang terjadi, namun kejadian singkat tadi sudah berakhir, semua orang pun menyambut Mainchara yang baru saja bergabung ke guild.
+
 Setelah itu Mainchara mendapatkan ruangan untuk menaruh barang-barangnya dan langsung ke quest counter untuk mendapatkan guild quest yang akan meningkatkan reputasi guild kepada publik dan memberikan efek pada rank guild.
-Mainchara berada di quest counter
+
+Mainchara berada di quest counter.
 Mainchara : "Permisi, saya ingin mengambil guild quest."
 Quest counter : "Baik ini adalah list quest nya"
 Quest counter memberikan list quest yang kebanyakan adalah berburu hewan buas yang beberapa bulan ini sering muncul
 Mainchara : "Kebanyakan questnya permbersihan hewan buas ya? padahal saya ingin sesuatu yang ada kaitannya dengan perompak, bahkan hewan buas ini baru saya dengar."
-Quest counter : "Ya, belakangan ini hewan buas semakin agresif, bahkan laporan dari tim pengintai sebelumnya, tempat yang tadinya dikuasai perompak sekarang dipenuhi hewan buas baru. sepertinya hewan buas baru ini bisa reproduksi sangat cepat."
+Quest counter : "Ya, belakangan ini hewan buas semakin agresif, bahkan laporan dari tim pengintai sebelumnya, tempat yang tadinya dikuasai perompak sekarang dipenuhi hewan buas spesies baru. sepertinya hewan buas spesies baru ini bisa reproduksi sangat cepat."
+
 Mainchara : "Apakah hewan buas ini ada kaitannya dengan hewan yang bisa melakukan sihir?"
+
 Quest counter : "Mungkin saja, karena laporan sebelumnya juga ada sarang hewan buas baru yang menghasilkan sumber air, dan ada juga menghasilkan sumber panas bumi."
+
 Mainchara : "Saya akan ambil quest ini yang berjudul 'pembersihan hewan buas dari sumber daya alam baru'."
 Quest counter : “Berhati-hatilah”
+
 Mainchara kembali ke Linfei untuk lapor memulai melakukan quest
 Linfei : "Saya akan ikut, karena ini adalah quest pertama mu. role ku disini adalah support"
 Pada saat melakukan quest hanya dengan 2 orang, strategi yang digunakan adalah menghindar dari serangan dan support memberikan beberapa elemen agar pedang Mainchara bisa digunakan secara efektif dan beberapa restorasi.
