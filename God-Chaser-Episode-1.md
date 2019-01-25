@@ -322,6 +322,7 @@ Para perompak tertawa, namun tawa itu tidak berlangsung lama, para tentara dari 
 Setelah semua kekacauan berakhir, pemimpin The Ruler mengumumkan pada warga sekitar bahwa serangan ini berasalkan dari Wahyaudi, dan The best False God slayer dari Guild Linfei bukan pembelot yang akan menghancurkan kota. Sementara Guild Linfei dinaikan kembali Rank nya menjadi Rank 5, dan Enforcer secara rahasia dipromosikan 1 rank lebih baik dari sebelumnya.
 
 Wahyaudai : **"oh jadi begini cara main mu, baiklah akan ku terima tantanganmu!"**
+
 Rival2 : **“...”**
 
 End...?
