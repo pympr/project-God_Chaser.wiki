@@ -96,7 +96,7 @@ Enforcer menanyakan pertanyaan tersebut kepada Mainchara secara teriak-teriak.
 
 Enforcer : **“Nama guild ini awalnya adalah Medevic! tapi wanita ini mencurinya dengan cara licik! Menggunakan wewenang The Ruler supaya saya, sebagai Ketua guild tidak bisa mempertahankan posisi saya!”**
 
-Linfei : “Mainchara jangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”
+Linfei : **“Mainchara jangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”**
 
 Mainchara membantu Linfei karena perkataan Linfei lebih masuk akal. Mainchara menebas Enforcer membuatnya jatuh. Enforcer pun pergi sambil meneror.
 
@@ -123,6 +123,7 @@ Mainchara : **"Apakah hewan buas ini ada kaitannya dengan hewan yang bisa melaku
 Quest counter : **"Mungkin saja, karena laporan sebelumnya juga ada sarang hewan buas baru yang menghasilkan sumber air, dan ada juga menghasilkan sumber panas bumi."**
 
 Mainchara : **"Saya akan ambil quest ini yang berjudul 'pembersihan hewan buas dari sumber daya alam baru'."**
+
 Quest counter : **“Berhati-hatilah”**
 
 Mainchara kembali ke Linfei untuk lapor memulai melakukan quest
