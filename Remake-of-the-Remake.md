@@ -54,9 +54,13 @@ Marvy: **(Ternyata dia Enforcer yang dirumorkan itu, Pantas saja sangat kuat).**
 Ternyata Mercenary tersebut adalah Enforcer, Enforcer ini adalah seorang barbarian, lebih ganas dari hewan buas yang ada, menyerang dengan brutal, membuat semua perhatian kepadanya, membiarkan Mainchara mempunya peluang untuk menyerang sampai semua perompak kalah.
 
 Enforcer : **“Jalan dari sini menuju timur memang dipenuhi perompak yang sering merampok adventurer baru. Kalau boleh tau tujuan mu kemana?”**
+
 Mainchara : **“Menuju kota Turaag, aku akan memulai kehidupan sebagai adventurer ku di sana.”**
+
 Enforcer : **"oh kota Turaag. Memang kota itu banyak adventurer muda sepertimu, bahkan aku memulai adventure ku mulai dari sana."**
+
 Enforcer : **"kita akan kesana bersama, tidak perlu bayar, karena saya pun butuh teman di perjalanan ini."**
+
 Enforcer : **“Pedang yang kau bawa menunjukan bahwa kau bisa bertarung dan bukan seorang penakut. Lebih baik kita bekerja sama.”**
 
 Di perjalanan yang panjang, banyak tantangan dan rintangan yang menghadang Enforcer dan Mainchara, mereka berdua bekerja sama agar tidak dirampok atau dihabisi hewan buas, membuat persahabatan yang erat.
@@ -71,18 +75,27 @@ Enforcer : **“Tidak apa-apa, karena saya juga ingin memulai ulang. Good day!�
 Mainchara langsung mencari tempat Guild yang dituju. Kota Turaag adalah kota besar yang megah. Banyak bangunan besar dan prajurit The Ruler yang berpatroli dengan gagah. Mainchara pun perhatiannya teralihkan karena kemegahan kota ini. Namun tidak lama Mainchara menemukan tempat Guild yang di tuju. Mainchara langsung bertemu dengan Linfei dan memintanya untuk bergabung.
 
 Linfei : **"Selamat datang di guild Vyhercanoise. Guild kami handal dalam crafting dan explorasi, namun kami kekurangan Striker, tapi bila kami menemukan Striker kami akan menjadi guild yang kuat. apakah kau seorang Striker?"**
+
 Mainchara : **"Striker!?” **
+
 Mainchara menyebutkan istilah itu dengan nada suara yang kebingungan.
+
 Linfei :** “Striker adalah seorang yang handal dalam menyerang, targetnya bisa orang atau monster, kadang juga sebuah benda atau bangunan.”**
+
 Linfei : **"Maaf sebaiknya saya memperkenalkan diri dulu. Nama saya Linfei. saya adalah Ketua Guild disini. Apakah kau ingin bergabung dengan guild kami sebagai striker?"**
-Tanpa 
+
+Tanpa berpikir panjang Mainchara membalasnya
+
 Mainchara : **"Baik akan saya akan bergabung!"**
 
 Mainchara dan Linfei berjabat tangan. Namun tiba-tiba Enforcer datang secara cepat menabrak Mainchara dan menyerang Linfei. Linfei menahan serangan Enforcer dengan perisai sihirnya.
 
 Enforcer : **“Kau yakin akan masuk guild busuk ini huh!? Apa kau yakin!?”**
+
 Enforcer menanyakan pertanyaan tersebut kepada Mainchara secara teriak-teriak.
+
 Enforcer : **“Nama guild ini awalnya adalah Medevic! tapi wanita ini mencurinya dengan cara licik! Menggunakan wewenang The Ruler supaya saya, sebagai Ketua guild tidak bisa mempertahankan posisi saya!”**
+
 Linfei : “Mainchara jangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”
 
 Mainchara membantu Linfei karena perkataan Linfei lebih masuk akal. Mainchara menebas Enforcer membuatnya jatuh. Enforcer pun pergi sambil meneror.
@@ -94,10 +107,15 @@ Semua anggota Guild keluar gedung guild untuk melihat apa yang terjadi, namun ke
 Setelah itu Mainchara mendapatkan ruangan untuk menaruh barang-barangnya dan langsung ke quest counter untuk mendapatkan guild quest yang akan meningkatkan reputasi guild kepada publik dan memberikan efek pada rank guild.
 
 Mainchara berada di quest counter.
+
 Mainchara : **"Permisi, saya ingin mengambil guild quest."**
+
 Quest counter : **"Baik ini adalah list quest nya"**
+
 Quest counter memberikan list quest yang kebanyakan adalah berburu hewan buas yang beberapa bulan ini sering muncul
+
 Mainchara : **"Kebanyakan questnya permbersihan hewan buas ya? padahal saya ingin sesuatu yang ada kaitannya dengan perompak, bahkan hewan buas ini baru saya dengar."**
+
 Quest counter : **"Ya, belakangan ini hewan buas semakin agresif, bahkan laporan dari tim pengintai sebelumnya, tempat yang tadinya dikuasai perompak sekarang dipenuhi hewan buas spesies baru. sepertinya hewan buas spesies baru ini bisa reproduksi sangat cepat."**
 
 Mainchara : **"Apakah hewan buas ini ada kaitannya dengan hewan yang bisa melakukan sihir?"**
@@ -120,6 +138,7 @@ Mainchara dan Linfei menjadi teman sejati karena telah melakukan banyak quest be
 False god ini bisa membuat situs sumber daya alam baru dan meningkatkan kesuburannya sehingga mempercepat reproduksi hewan buas di sekitarnya. False god seharusnya tidak agresif terhadap manusia, False god menjadi agresif karena telah tercemar, ternodai oleh sihir kegelapan(black magic)
 
 Linfei : **"Mainchara! ini adalah False god, kita harus menembakan sinyal SOS agar The Ruler bisa membantu kita!"**
+
 Mainchara : **"Baiklah!"**
 
 False God pun menyerang 
@@ -209,6 +228,7 @@ Mainchara: **"Enforcer!"**
 semua orang melihat pada Mainchara.
 
 Mainchara menaburkan serpihan thropy...
+
 Mainchara: **"Kau tau ini!? apakah ini semua perbuatanmu!?"**
 
 Semua warga yang melihat kaget.
