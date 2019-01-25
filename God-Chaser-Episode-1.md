@@ -1,5 +1,7 @@
 Diketahui, ada seorang petualang yang telah lulus dari sekolahnya yang merupakan sekolah untuk khusus berlatih menjadi seorang kesatria. Pada sekolah tersebut mengajarkan berbagai cara untuk bertarung, baik dengan senjata tajam maupun tumpul. Di era persaingan yang sengit untuk menjadi yang terbaik di sekolah kesatria tersebut mucul 3 lulusan kesatria pedang terbaik dengan skor kelulusan yang tidak pernah ada yang mencapai skor tersebut dari angkatan manapun yang menyamainya. Salah satu dari lulusan terbaik itu bernama Marvy. 
 
+Mainchara : **"Baiklah Saatnya menjelajahi dunia!"**
+
 Marvy diketahui merupakan seorang kesatria yang memiliki keinginan menjadi petualang (Adventurer) yang kuat dan handal untuk menjelajahi dunia penuh misteri yang saat ini masih dalam tahap penciptaan yang berangsur - angsur. Dalam langkah menjadi kesatria yang hebat, telah disepakati oleh seluruh petualang yang ada di dunia terdapat tiga prinsip yang harus dimiliki untuk menjadi petualang, ketiga hal itu disebut Adventurer key.
 
 _Dari Adventurer key, yang pertama adalah Kekuatan, untuk menjelajahi dunia tentu seorang petualang harus kuat terhadap rintangan yang ada. Yang kedua adalah Kekayaan, kekayaan harta maupun pengetahuan adalah hal penting untuk seorang petualang. Dan yang terakhir adalah Popularitas, bila penemuan seorang petualang tidak populer maka penemuan itu mungkin sudah ditemukan oleh petualang lain atau akurasi penemuan itu tidak tepat atau tidak masuk akal._
