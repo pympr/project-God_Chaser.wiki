@@ -14,6 +14,8 @@ Pada saat Marvy ingin menyewa sebuah transportasi, Marvy bertemu dengan seorang 
 
 Mercenary : **“Yo! Nona petualang muda kau perlu bantuan ? Aku akan senang hati membantu mu." . "Cukup beri Aku Gold yang kita sepakati tiap bulan maka Aku ,Azex Dellorto Vorengih sang Enforcer akan membelamu sampai mati!!”**
 
+Marvy : **(Oh apakah dia Enforcer legendaris itu!? yang mempunyai kekuatan False god)**
+
 Namun Marvy ingat apa yang dikatakan Gurunya, bahwa jika menemui Mercenary seperti ini biasanya adalah dia merupakan mantan kriminal yang ingin diakui kembali menjadi petualang, biasanya menjebak petualang baru atau kurang pengalaman untuk diculik dan diberikan kepada boss perompak untuk dijadikan tawanan. Oleh karena itu Marvy pun menolak tawaran Mercenary tersebut.
 
 Marvy: **“Hmmm, Maaf Aku tidak tertarik.”**
