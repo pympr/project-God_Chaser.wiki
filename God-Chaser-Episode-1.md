@@ -52,7 +52,7 @@ Disinilah medan uji coba kemampuan Marvy yang sudah terlatih, Marvy menendang se
 
 Namum setelah beberapa menit perompak menggunakan tanah yang dilemparkan ke mata Marvy membuat mata Marvy tidak bisa melihat sementara. 
 
-Perompak 1 : **“Hah! Lihat" . "Sudah Ku katakan, sebaiknya Kau membayar". **
+Perompak 1 : **“Hah! Lihat! Sudah Ku katakan, sebaiknya Kau membayar!"**
 
 Perompak mendekatkan wajahnya ke wajah Marvy sembari berbisik. 
 
@@ -60,7 +60,7 @@ Perompak ! : **"iya kan? muehehehe”**
 
 Perompak berhasil membuka jaket Marvy namun...
 
-Mercenary: **“Huh, ada apa itu ?". **
+Mercenary: **“Huh, ada apa itu ?"**
 
 Mercenary melihat yang sedang ditawan oleh perompak adalah wajah yang dia kenal
 
@@ -68,13 +68,15 @@ Mercenary: **"Dia itu kan?!”**
 
 Mercenary bergegas datang menyelamatkan, menabrakan Dodo miliknya ke Perompak yang telah melawan dan berusaha membuka pakaian Marvy.
 
-Mercenary: **"Oi, Kau baik-baik saja ?"."Sepertinya kau baik-baik saja** sembari melihat keadaan Marvy
+Mercenary: **"Oi, Kau baik-baik saja ? Sepertinya begitu."** sembari melihat keadaan Marvy
 
 Mercenary: **“Dengarlah!. Orang-orang sering memanggilku Enforcer, dan kalian tidak ada tandingannya dengan Enforcer!”** Berkata demikian sembari memasang wajah sombong
 
 Marvy: **"Aku sudah dengar, sebelumnya kau sudah bilang kan?".**
 
-Marvy: **(Ternyata dia Enforcer yang dirumorkan itu, Pantas saja sangat kuat).**
+Mercenary: **"Ya. Saya adalah salah satu keturunan Vorenggih."**
+
+Marvy: **(Ternyata dia adalah Enforcer yang dirumorkan itu, Pantas saja sangat kuat).**
  
 Ternyata Mercenary tersebut adalah Enforcer, Enforcer ini adalah seorang barbarian, lebih ganas dari hewan buas yang ada, menyerang dengan brutal, membuat semua perhatian kepadanya, membiarkan Marvy mempunya peluang untuk menyerang sampai semua perompak kalah.
 
