@@ -1,6 +1,6 @@
 Diketahui, ada seorang petualang yang telah lulus dari sekolahnya yang merupakan sekolah untuk khusus berlatih menjadi seorang kesatria. Pada sekolah tersebut mengajarkan berbagai cara untuk bertarung, baik dengan senjata tajam maupun tumpul. Di era persaingan yang sengit untuk menjadi yang terbaik di sekolah kesatria tersebut mucul 3 lulusan kesatria pedang terbaik dengan skor kelulusan yang tidak pernah ada yang mencapai skor tersebut dari angkatan manapun yang menyamainya. Salah satu dari lulusan terbaik itu bernama Marvy. 
 
-Mainchara : **"Baiklah Saatnya menjelajahi dunia!"**
+Marvy : **"Baiklah Saatnya menjelajahi dunia!"**
 
 Marvy diketahui merupakan seorang kesatria yang memiliki keinginan menjadi petualang (Adventurer) yang kuat dan handal untuk menjelajahi dunia penuh misteri yang saat ini masih dalam tahap penciptaan yang berangsur - angsur. Dalam langkah menjadi kesatria yang hebat, telah disepakati oleh seluruh petualang yang ada di dunia terdapat tiga prinsip yang harus dimiliki untuk menjadi petualang, ketiga hal itu disebut Adventurer key.
 
@@ -24,29 +24,29 @@ Marvy: **“Hmmm, Maaf Aku tidak tertarik.”**
 
 Mercenary tersebut terlihat cemberut dan berwajah masam, Marvy pun kemudian pergi sendiri dengan transportasi yang disewanya. Transportasi ini bukanlah binatang kuda melainkan unggas berukuran besar, orang-orang sering memanggilnya Dodo, unggas ini adalah alternatif dari kuda yang terlalu mahal.
 
-Namun ditengah perjalanan Mainchara dihadang oleh 4 perompak yang menginginkan harta Marvy.
+Namun ditengah perjalanan Marvy dihadang oleh 4 perompak yang menginginkan harta Marvy.
   
 Perompak 1 : **“Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melanjutkan perjalanan mu, agar Kau selamat Kau harus membayar biaya keamanan, bila tidak Muehehe" . "Kau bisa menggunakan tubuhmu sebagai bayarannya pun tidak apa-apa. Muehehehe!!”**
 
-Mainchara : **(Sial, para perompak yang menyebalkan!)**
+Marvy : **(Sial, para perompak yang menyebalkan!)**
 
 Perompak 4 : **“Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”**
 
-Mainchara : **(Iya kamu benar! Emblem yang ku pakai ini menunjukan bahwa aku adalah seorang petualang terdaftar! sebaiknya kalian tidak macam-macam dengan ku!)**
+Marvy : **(Iya kamu benar! Emblem yang ku pakai ini menunjukan bahwa aku adalah seorang petualang terdaftar! sebaiknya kalian tidak macam-macam dengan ku!)**
 
 Perompak 1 : **“Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”**
 
-Mainchara : **(Dasar perompak rendahan, sebaiknya tidak usah ku hiraukan mereka dan tetap berjalan.)**
+Marvy : **(Dasar perompak rendahan, sebaiknya tidak usah ku hiraukan mereka dan tetap berjalan.)**
 
 Ke-empat perompak ini tertawa sambil menghalangi jalan Marvy, namun Marvy mengabaikan ke-empat Perompak itu dan memaksa mendorong-dorong perompak dengan Dodonya
 
 Perompak 3 : **“Hah! Mau kemana Kau?! Kau tidak boleh seenaknya lewat!”**
 
-Perompak 3 menarik Mainchara jatuh dari unggasnya.
+Perompak 3 menarik Marvy jatuh dari unggasnya.
 
 Perompak 2 : **“Ayolah Bos, Jangan banyak lama, kita langsung saja nikmati nona muda ini!”**
 
-Mainchara : **(Oh beraninya kalian melakukan ini! kalian akan mendapatkan balasan yang sangat pahit!**
+Marvy : **(Oh beraninya kalian melakukan ini! kalian akan mendapatkan balasan yang sangat pahit!**
 
 Disinilah medan uji coba kemampuan Marvy yang sudah terlatih, Marvy menendang semua kepala perompak satu-per-satu sebelum para perompak bisa mengambil senjatanya, Marvy bisa bertarung melawan semua perompak. 
 
@@ -58,7 +58,7 @@ Perompak mendekatkan wajahnya ke wajah Marvy sembari berbisik.
 
 Perompak ! : **"iya kan? muehehehe”**
 
-Perompak berhasil membuka jaket Mainchara namun...
+Perompak berhasil membuka jaket Marvy namun...
 
 Mercenary: **“Huh, ada apa itu ?". **
 
@@ -76,11 +76,11 @@ Marvy: **"Aku sudah dengar, sebelumnya kau sudah bilang kan?".**
 
 Marvy: **(Ternyata dia Enforcer yang dirumorkan itu, Pantas saja sangat kuat).**
  
-Ternyata Mercenary tersebut adalah Enforcer, Enforcer ini adalah seorang barbarian, lebih ganas dari hewan buas yang ada, menyerang dengan brutal, membuat semua perhatian kepadanya, membiarkan Mainchara mempunya peluang untuk menyerang sampai semua perompak kalah.
+Ternyata Mercenary tersebut adalah Enforcer, Enforcer ini adalah seorang barbarian, lebih ganas dari hewan buas yang ada, menyerang dengan brutal, membuat semua perhatian kepadanya, membiarkan Marvy mempunya peluang untuk menyerang sampai semua perompak kalah.
 
 Enforcer : **“Jalan dari sini menuju timur memang dipenuhi perompak yang sering merampok adventurer baru. Kalau boleh tau tujuan mu kemana?”**
 
-Mainchara : **“Menuju kota Turaag, aku akan memulai kehidupan sebagai adventurer ku di sana.”**
+Marvy : **“Menuju kota Turaag, aku akan memulai kehidupan sebagai adventurer ku di sana.”**
 
 Enforcer : **"oh kota Turaag. Memang kota itu banyak adventurer muda sepertimu, bahkan aku memulai adventure ku mulai dari sana."**
 
@@ -88,24 +88,24 @@ Enforcer : **"kita akan kesana bersama, tidak perlu bayar, karena saya pun butuh
 
 Enforcer : **“Pedang yang kau bawa menunjukan bahwa kau bisa bertarung dan bukan seorang penakut. Lebih baik kita bekerja sama.”**
 
-Di perjalanan yang panjang, banyak tantangan dan rintangan yang menghadang Enforcer dan Mainchara, mereka berdua bekerja sama agar tidak dirampok atau dihabisi hewan buas, membuat persahabatan yang erat.
+Di perjalanan yang panjang, banyak tantangan dan rintangan yang menghadang Enforcer dan Marvy, mereka berdua bekerja sama agar tidak dirampok atau dihabisi hewan buas, membuat persahabatan yang erat.
 Setelah sampai di kota Turaag, mereka berpisah.
 
 Enforcer : **“Kita sampai di Turaag, kota yang membuat para adventurer sukses di dunia ini.”**
 
-Mainchara : **“Terima kasih atas perlindungannya.”**
+Marvy : **“Terima kasih atas perlindungannya.”**
 
-Enforcer : **“Tidak apa-apa, karena saya juga ingin memulai ulang. Good day!”**
+Enforcer : **“Tidak apa-apa, karena saya juga ingin memulai ulang. Sampai jumpa lagi!”**
 
-Mainchara langsung mencari tempat Guild yang dituju. Kota Turaag adalah kota besar yang megah. Banyak bangunan besar dan prajurit The Ruler yang berpatroli dengan gagah. Mainchara pun perhatiannya teralihkan karena kemegahan kota ini. Namun tidak lama Mainchara menemukan tempat Guild yang di tuju. Mainchara langsung bertemu dengan Linfei dan memintanya untuk bergabung.
+Marvy langsung mencari tempat Guild yang dituju. Kota Turaag adalah kota besar yang megah. Banyak bangunan besar dan prajurit The Ruler yang berpatroli dengan gagah. Marvy pun perhatiannya teralihkan karena kemegahan kota ini. Namun tidak lama Marvy menemukan tempat Guild yang di tuju. Mainchara langsung bertemu dengan Linfei dan memintanya untuk bergabung.
 
 Linfei : **"Selamat datang di guild Vyhercanoise. Guild kami handal dalam crafting dan explorasi, namun kami kekurangan Striker, tapi bila kami menemukan Striker kami akan menjadi guild yang kuat. apakah kau seorang Striker?"**
 
-Mainchara : **"Striker!?” **
+Mainchara : **"Striker!?”**
 
 Mainchara menyebutkan istilah itu dengan nada suara yang kebingungan.
 
-Linfei :** “Striker adalah seorang yang handal dalam menyerang, targetnya bisa orang atau monster, kadang juga sebuah benda atau bangunan.”**
+Linfei : **“Striker adalah seorang yang handal dalam menyerang, targetnya bisa orang atau monster, kadang juga sebuah benda atau bangunan.”**
 
 Linfei : **"Maaf sebaiknya saya memperkenalkan diri dulu. Nama saya Linfei. saya adalah Ketua Guild disini. Apakah kau ingin bergabung dengan guild kami sebagai striker?"**
 
