@@ -103,33 +103,39 @@ Linfei : **"Selamat datang di guild Vyhercanoise. Guild kami handal dalam crafti
 
 Marvy: **"Striker!?”**
 
-Marvymenyebutkan istilah itu dengan nada suara yang kebingungan.
+Marvy menyebutkan istilah itu dengan nada suara yang kebingungan.
 
 Linfei : **“Striker adalah seorang yang handal dalam menyerang, targetnya bisa orang atau monster, kadang juga sebuah benda atau bangunan.”**
 
 Linfei : **"Maaf sebaiknya saya memperkenalkan diri dulu. Nama saya Linfei. saya adalah Ketua Guild disini. Apakah kau ingin bergabung dengan guild kami sebagai striker?"**
 
-Tanpa berpikir panjang Marvymembalasnya
+Tanpa berpikir panjang Marvy membalasnya
 
 Marvy: **"Baik akan saya akan bergabung!"**
 
-Marvydan Linfei berjabat tangan. Namun tiba-tiba Enforcer datang secara cepat menabrak Marvydan menyerang Linfei. Linfei menahan serangan Enforcer dengan perisai sihirnya.
+Marvy dan Linfei berjabat tangan. Namun tiba-tiba Enforcer datang secara cepat menabrak Marvy dan menyerang Linfei. Linfei menahan serangan Enforcer dengan perisai sihirnya.
 
 Enforcer : **“Kau yakin akan masuk guild busuk ini huh!? Apa kau yakin!?”**
 
-Enforcer menanyakan pertanyaan tersebut kepada Marvysecara teriak-teriak.
+Enforcer menanyakan pertanyaan tersebut kepada Marvy secara teriak-teriak.
 
 Enforcer : **“Nama guild ini awalnya adalah Medevic! tapi wanita ini mencurinya dengan cara licik! Menggunakan wewenang The Ruler supaya saya, sebagai Ketua guild tidak bisa mempertahankan posisi saya!”**
 
-Linfei : **“Marvyjangan dengarkan perkataan orang gila ini, dia ada mantan kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”**
+Linfei : **“Marvy jangan dengarkan perkataan orang gila ini, dia adalah seorang kriminal, tidak mungkin dia seorang Ketua guild sebelumnya!”**
 
-Marvymembantu Linfei karena perkataan Linfei lebih masuk akal. Marvymenebas Enforcer membuatnya jatuh. Enforcer pun pergi sambil meneror.
+Marvy memilih untuk membantu Linfei. Marvy menebas Enforcer membuatnya jatuh. Enforcer pun pergi sambil meneror.
 
 Enforcer : **"Akan aku balas perbuatanmu ini, Tidak akan ku lupakan!"**
 
-Semua anggota Guild keluar gedung guild untuk melihat apa yang terjadi, namun kejadian singkat tadi sudah berakhir, semua orang pun menyambut Marvyyang baru saja bergabung ke guild.
+Semua anggota Guild keluar gedung guild untuk melihat apa yang terjadi, namun kejadian singkat tadi sudah berakhir, semua orang pun menyambut Marvy yang baru saja bergabung ke guild.
 
-Setelah itu Marvymendapatkan ruangan untuk menaruh barang-barangnya dan langsung ke quest counter untuk mendapatkan guild quest yang akan meningkatkan reputasi guild kepada publik dan memberikan efek pada rank guild.
+Anggota guild 1 : **"Benar-benar hebat!"**
+
+Anggota guild 2 : **"Luar biasa! untuk seorang Pemula!"**
+
+Anggota guild 3 : **"Kamu sangat diterima disini."**
+
+Setelah itu Marvy mendapatkan ruangan untuk menaruh barang-barangnya dan langsung ke quest counter untuk mendapatkan guild quest yang akan meningkatkan reputasi guild kepada publik dan memberikan efek pada rank guild.
 
 Marvyberada di quest counter.
 
