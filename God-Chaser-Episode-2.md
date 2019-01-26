@@ -1,16 +1,34 @@
-Elna: “Marvy...”
+Elna: **“Marvy...”**
+
 Dari kejauhan Elna melihat Marvy yang sedang menangis, Elna pun berjalan menuju Marvy
-Elna: “Apa yang terjadi disini.”
-Marvy: “Elna?” *tangisan Marvy pun berhenti*
+
+Elna: **“Apa yang terjadi disini.”**
+
+Marvy: **“Elna?”** 
+
+**tangisan Marvy pun berhenti**
+
 Setelah mendekati Marvy, Elna terkejut setelah melihat mayat yang terbaring di sebelah Marvy
-Elna: “Kau membunuh Rivaldi!?”
-Marvy: “Dia adalah salah satu dari Wahyaudai.”
-Elna: “Tidak mungkin, kita masuk ke sekolah yang sama diajarkan bahwa Wahyaudai adalah musuh kita, kita harus cari tau apa tujuannya.”
+
+Elna: **“Kau membunuh Rivaldi!?”**
+
+Marvy: **“Dia adalah salah satu dari Wahyaudai.”**
+
+Elna: **“Tidak mungkin, kita masuk ke sekolah yang sama diajarkan bahwa Wahyaudai adalah musuh kita, kita harus cari tau apa tujuannya.”**
+
+Marvy : **"Tapi ini kenyataan! Dia yang memimpin serangan ini."**
+
 Marvy dan Elna memeriksa seluruh tubuh Rivaldi untuk mencari petunjuk mengapa Rivaldi membelot menjadi Wahyaudai, Namun usaha mereka sia-sia. Tidak ada satu petunjuk apapun dari tubuh Rivaldi, jasad Rivaldi pun dikuburkan di kota asalnya.
-Elna: “Sebenarnya bagaimana Rivaldi tewas, apa yang dikatakannya sebelum dia meninggal?”
-Marvy: “Dia berteriak seperti “Hilang lah kau roh gelap.””
-Elna: *Apakah Rivaldi membebaskan Marvy dari kendali Wahyaudai, selama ini yang Marvy lakukan adalah membunuh False god yang tidak tercemar*
-Elna: “Saya akan mecari tau apa yang terjadi kepada Rivaldi sementara kau... kau jaga kota ini dari serangan para Wahyaudai.”
+
+Elna: **“Sebenarnya bagaimana Rivaldi tewas, apa yang dikatakannya sebelum dia meninggal?”**
+
+Marvy: **“Dia berteriak seperti “Hilang lah kau roh gelap.””**
+
+Elna: **(Apakah Rivaldi membebaskan Marvy dari kendali Wahyaudai, selama ini yang Marvy lakukan adalah membunuh False god yang tidak tercemar)**
+
+Elna: **“Saya akan mecari tau apa yang terjadi kepada Rivaldi sementara kau... kau jaga kota ini dari serangan para Wahyaudai.”**
+
+Marvy : **"Tidak saya ikut!"**
  
 Elna pergi ke selatan dan bertemu dengan Azex, mempelajari jurus kekebalan Earth form dan memantapkan Tiger(fighting) style, lalu menemukan petunjuk bahwa Rivaldi adalah pembelot dari Wahyaudai.
 
