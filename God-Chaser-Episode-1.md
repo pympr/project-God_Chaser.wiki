@@ -26,11 +26,13 @@ Perompak 1 : **“Hey Nona muda, berhenti disitu!" "Muehehehe, sebelum Kau melan
 
 Mainchara : **(Sial, para perompak yang menyebalkan!)**
 
-Perompak 4 :** “Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”**
+Perompak 4 : **“Uh, B-Bos sepertinya nona muda ini adalah petualang, kita harus berhati-hati bos.”**
 
 Mainchara : **(Iya kamu benar! Emblem yang ku pakai ini menunjukan bahwa aku adalah seorang petualang terdaftar! sebaiknya kalian tidak macam-macam dengan ku!)**
 
-Perompak 1 :** “Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”**
+Perompak 1 : **“Halah bacot! Tidak usah khawatir, petualang atau bukan dia tetap saja seorang wanita. Muehehe!!”**
+
+Mainchara : **(Dasar perompak rendahan, sebaiknya tidak usah ku hiraukan mereka dan tetap berjalan.)**
 
 Ke-empat perompak ini tertawa sambil menghalangi jalan Marvy, namun Marvy mengabaikan ke-empat Perompak itu dan memaksa mendorong-dorong perompak dengan Dodonya
 
@@ -40,9 +42,17 @@ Perompak 3 menarik Mainchara jatuh dari unggasnya.
 
 Perompak 2 : **“Ayolah Bos, Jangan banyak lama, kita langsung saja nikmati nona muda ini!”**
 
-Disinilah medan uji coba kemampuan Marvy yang sudah terlatih, Marvy menendang semua kepala perompak satu-per-satu sebelum para perompak bisa mengambil senjatanya. Marvy bisa bertarung melawan semua perompak, namum setelah beberapa menit perompak menggunakan tanah yang dilemparkan ke mata Marvy membuat mata Marvy tidak bisa melihat sementara. 
+Mainchara : **(Oh beraninya kalian melakukan ini! kalian akan mendapatkan balasan yang sangat pahit!**
 
-Perompak 1 : **“Hah! Lihat" . "Sudah Ku katakan, sebaiknya Kau membayar". Perompak mendekatkan wajahnya ke wajah Marvy sembari berbisik. "iya kan? muehehehe”**
+Disinilah medan uji coba kemampuan Marvy yang sudah terlatih, Marvy menendang semua kepala perompak satu-per-satu sebelum para perompak bisa mengambil senjatanya, Marvy bisa bertarung melawan semua perompak. 
+
+Namum setelah beberapa menit perompak menggunakan tanah yang dilemparkan ke mata Marvy membuat mata Marvy tidak bisa melihat sementara. 
+
+Perompak 1 : **“Hah! Lihat" . "Sudah Ku katakan, sebaiknya Kau membayar". **
+
+Perompak mendekatkan wajahnya ke wajah Marvy sembari berbisik. 
+
+Perompak ! : **"iya kan? muehehehe”**
 
 Perompak berhasil membuka jaket Mainchara namun...
 
@@ -52,10 +62,11 @@ Mercenary melihat yang sedang ditawan oleh perompak adalah wajah yang dia kenal
 
 Mercenary: **"Dia itu kan?!”**
 
-Mercenary bergegas datang menyelamatkan, menabrakan Dodo miliknya ke Perompak yang telah menawan dan berusaha membuka pakaian Marvy.
+Mercenary bergegas datang menyelamatkan, menabrakan Dodo miliknya ke Perompak yang telah melawan dan berusaha membuka pakaian Marvy.
 
 Mercenary: **"Oi, Kau baik-baik saja ?"."Sepertinya kau baik-baik saja** sembari melihat keadaan Marvy
-Mercenary: **“Dengarlah!. Orang-orang sering memanggilku Enforcer, dan kalian tidak ada tandingannya dengan Enforcer!”** Berkata demikian sembari memasang wajah cocky (referensi LuBu DW)
+
+Mercenary: **“Dengarlah!. Orang-orang sering memanggilku Enforcer, dan kalian tidak ada tandingannya dengan Enforcer!”** Berkata demikian sembari memasang wajah sombong
 
 Marvy: **"Aku sudah dengar, sebelumnya kau sudah bilang kan?".**
 Marvy: **(Ternyata dia Enforcer yang dirumorkan itu, Pantas saja sangat kuat).**
